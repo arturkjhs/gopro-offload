@@ -7,6 +7,8 @@ page in your browser where you pick what to download.
 
 No MTP, no Quik, no SD card reader, nothing to install besides Python.
 
+![GoPro Offload: thumbnail grid grouped by day, with a download in progress](docs/screenshot.png)
+
 ## Why
 
 GoPro discontinued Quik for desktop, and macOS has no native MTP support, so
